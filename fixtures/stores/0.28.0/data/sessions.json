@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "activeSessionId": "66817e23",
+  "sessions": {
+    "66817e23": {
+      "id": "66817e23",
+      "name": "Session 1",
+      "manuallyNamed": false,
+      "createdAt": "2026-11-28T03:29:00.595Z",
+      "lastAccessedAt": "2026-11-28T03:29:00.595Z"
+    }
+  }
+}

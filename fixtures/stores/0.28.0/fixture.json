@@ -1,0 +1,85 @@
+{
+  "host": "0.28.0",
+  "before": "2026-11-28T03:28:54.283Z",
+  "capturedAt": "2026-11-28T03:28:54.283Z",
+  "source": "run",
+  "smokeCommit": "80f71962b3202cf6daf18104d302b31009b94c32",
+  "toolchain": {
+    "node": "v24.22.3",
+    "bun": "1.4.4",
+    "npm": "11.19.1",
+    "platform": "linux-x64"
+  },
+  "resolved": {
+    "@animalabs/chronicle": "0.7.1",
+    "@animalabs/membrane": "0.10.4",
+    "@animalabs/context-manager": "0.28.0",
+    "@animalabs/agent-framework": "0.35.4",
+    "@animalabs/connectome-host": "0.28.0",
+    "@animalabs/mcpl-core": "0.4.0",
+    "@animalabs/heartbeat-mcpl": "0.4.1"
+  },
+  "turns": [
+    {
+      "n": 1,
+      "text": "smoke capture 0.28.0 turn 1 aoexp0a9",
+      "reply": "SMOKE-REPLY aoexp0a9",
+      "ok": true
+    },
+    {
+      "n": 2,
+      "text": "smoke capture 0.28.0 turn 2 aoexp0a9",
+      "reply": "SMOKE-REPLY aoexp0a9",
+      "ok": true
+    }
+  ],
+  "steps": [
+    {
+      "name": "capture 0.28.0: npm install as of 2026-11-28T03:28:54.283Z",
+      "ok": true
+    },
+    {
+      "name": "capture 0.28.0: boot 1, one turn",
+      "ok": true
+    },
+    {
+      "name": "capture 0.28.0: boot 2, one turn",
+      "ok": true
+    }
+  ],
+  "absolutePaths": [
+    {
+      "file": ".recipe.json",
+      "count": 3
+    },
+    {
+      "file": "headless.log",
+      "count": 2
+    }
+  ],
+  "requests": 2,
+  "tools": [
+    "time--now",
+    "toolsets--open",
+    "toolsets--act",
+    "toolsets--look",
+    "toolsets--close",
+    "mcpl--heartbeat--heartbeat_status",
+    "mcpl--heartbeat--heartbeat_configure",
+    "mcpl--heartbeat--heartbeat_trigger",
+    "mcpl--heartbeat--reminder_add",
+    "mcpl--heartbeat--reminder_list",
+    "mcpl--heartbeat--reminder_cancel",
+    "channel_list",
+    "channel_open",
+    "channel_decline",
+    "channel_close",
+    "channel_publish",
+    "think",
+    "journal",
+    "skip_reply",
+    "drafts"
+  ],
+  "nonce": "aoexp0a9",
+  "pass": true
+}
