@@ -1,0 +1,14 @@
+
+--- session 2026-12-02T22:28:44.002Z ---
+[2026-12-02T22:28:44.002Z] headless start pid=1961853 dataDir=/home/work/t/7444bb45dc48/connectome-smoke-capture-KHZUDC/0.30.0/data socket=/home/work/t/7444bb45dc48/cs-st-1961807-capture1.sock
+[2026-12-02T22:28:44.003Z] socket listening at /home/work/t/7444bb45dc48/cs-st-1961807-capture1.sock
+[2026-12-02T22:28:44.028Z] client connected
+[2026-12-02T22:28:44.742Z] quiescent — emitting lifecycle:idle
+[2026-12-02T22:28:44.783Z] shutdown: shutdown:graceful
+
+--- session 2026-12-02T22:28:45.319Z ---
+[2026-12-02T22:28:45.320Z] headless start pid=1961899 dataDir=/home/work/t/7444bb45dc48/connectome-smoke-capture-KHZUDC/0.30.0/data socket=/home/work/t/7444bb45dc48/cs-st-1961807-capture2.sock
+[2026-12-02T22:28:45.321Z] socket listening at /home/work/t/7444bb45dc48/cs-st-1961807-capture2.sock
+[2026-12-02T22:28:45.372Z] client connected
+[2026-12-02T22:28:46.025Z] quiescent — emitting lifecycle:idle
+[2026-12-02T22:28:46.075Z] shutdown: shutdown:graceful
